@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="broadcast-server:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/broadcast_server_jar</output-path>
+    <root id="archive" name="broadcast-server.jar">
+      <element id="module-output" name="broadcast-server" />
+    </root>
+  </artifact>
+</component>
