@@ -200,39 +200,6 @@ Type your message and press Enter (/quit to exit):
 5. **Single Responsibility**: Each class has one clear purpose
 6. **Dependency Injection**: Server socket passed to BroadcastServer
 
-## Future Enhancements
-
-- [ ] Private messaging between users
-- [ ] User authentication
-- [ ] Message history/persistence
-- [ ] File transfer support
-- [ ] Encryption for secure communication
-- [ ] GUI client interface
-- [ ] User list display
-- [ ] Typing indicators
-- [ ] Message timestamps with date
-
-## Troubleshooting
-
-### Port Already in Use
-```
-Error: Address already in use
-```
-**Solution**: Either use a different port or wait a few minutes for the OS to release the port.
-
-### Connection Refused
-```
-Error: Connection refused
-```
-**Solution**: Ensure the server is running before connecting clients.
-
-### Client Disconnection Issues
-If a client doesn't disconnect properly, the server will detect the broken connection and clean up automatically.
-
-## License
-
-This project is created for educational purposes as part of a Java OOP course.
-
 ## Author
 
 Nou Reaksmey
